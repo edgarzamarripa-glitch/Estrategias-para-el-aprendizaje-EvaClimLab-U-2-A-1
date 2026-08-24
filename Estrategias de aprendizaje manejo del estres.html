@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estrategias para el aprendizaje · Manejo del Estrés</title>
+  <!-- Fuentes modernas y reset básico -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f5f9fc;
+      color: #1e2b3c;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 2.5rem;
+      box-shadow: 0 20px 40px -12px rgba(0, 20, 30, 0.15);
+      padding: 2.5rem 2.8rem;
+      transition: all 0.2s ease;
+    }
+
+    /* encabezado */
+    .header {
+      border-bottom: 3px solid #e7edf4;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0a2e4a;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.8rem;
+    }
+
+    .header h1 small {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #3d6a8c;
+      background: #e2eef9;
+      padding: 0.15rem 1rem;
+      border-radius: 40px;
+      letter-spacing: -0.01em;
+    }
+
+    .subhead {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.5rem;
+      color: #2f5575;
+    }
+
+    .subhead span {
+      background: #dce8f2;
+      padding: 0.2rem 1rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .subhead .badge {
+      background: #1b3b57;
+      color: white;
+      padding: 0.25rem 1.1rem;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    /* grid de tarjetas */
+    .estrategias-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.8rem;
+      margin: 2.5rem 0 1rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 1.6rem;
+      padding: 1.5rem 1.6rem 1.8rem;
+      box-shadow: 0 4px 12px rgba(0, 20, 30, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+      border: 1px solid #eaf0f6;
+      transition: transform 0.15s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px -8px rgba(20, 50, 70, 0.12);
+      border-color: #cdddee;
+    }
+
+    .card-number {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #2c6289;
+      background: #dfecf7;
+      padding: 0.15rem 0.7rem;
+      border-radius: 20px;
+      letter-spacing: 0.3px;
+      margin-bottom: 0.8rem;
+      align-self: flex-start;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #0f2d44;
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+
+    .card .desc-label {
+      font-weight: 600;
+      color: #2a4b66;
+      font-size: 0.85rem;
+      letter-spacing: 0.2px;
+      margin-top: 0.3rem;
+      border-bottom: 1px dashed #d3e0eb;
+      padding-bottom: 0.1rem;
+      display: inline-block;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #1f3a4f;
+      margin: 0.4rem 0 0.5rem;
+    }
+
+    .card .funcion {
+      background: #f2f8fe;
+      border-radius: 1rem;
+      padding: 0.8rem 1rem;
+      margin-top: 0.4rem;
+      border-left: 4px solid #3d7aa8;
+    }
+
+    .card .funcion strong {
+      font-weight: 600;
+      color: #124263;
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      margin-bottom: 0.15rem;
+    }
+
+    .card .funcion p {
+      font-size: 0.92rem;
+      margin: 0;
+      color: #1b3650;
+    }
+
+    /* pie de página / nota */
+    .footer-note {
+      margin-top: 2.8rem;
+      border-top: 2px solid #e7eef6;
+      padding-top: 1.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-note .logo-univ {
+      font-weight: 500;
+      color: #1d4361;
+    }
+
+    .footer-note .logo-univ strong {
+      font-weight: 700;
+      color: #0b293f;
+    }
+
+    .footer-note .modo {
+      background: #ebf3fa;
+      padding: 0.25rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1d4c6e;
+    }
+
+    .footer-note .modo i {
+      font-style: normal;
+      background: #1a3e5a;
+      color: white;
+      padding: 0.1rem 0.6rem;
+      border-radius: 30px;
+      margin-left: 0.3rem;
+    }
+
+    /* responsive */
+    @media (max-width: 680px) {
+      body { padding: 1rem; }
+      .container { padding: 1.5rem; }
+      .header h1 { font-size: 1.8rem; }
+      .header h1 small { font-size: 1rem; padding: 0.1rem 0.8rem; }
+      .estrategias-grid { grid-template-columns: 1fr; }
+      .card { padding: 1.2rem; }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 { font-size: 1.6rem; flex-direction: column; align-items: flex-start; }
+      .subhead { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- encabezado -->
+  <div class="header">
+    <h1>
+      Estrategias para el aprendizaje
+      <small>“Estrés”</small>
+    </h1>
+    <div class="subhead">
+      <span>🧠 Proyecto · Manejo del Estrés</span>
+      <span class="badge">Licenciatura Psicología · UJED</span>
+    </div>
+    <p style="margin-top: 0.6rem; color: #2b577b; font-weight: 400; font-size: 0.95rem;">
+      Facultad de Psicología · Universidad Juárez del Estado de Durango · Educación virtual
+    </p>
+  </div>
+
+  <!-- grid de estrategias (9) -->
+  <div class="estrategias-grid">
+
+    <!-- 1. ABC -->
+    <div class="card">
+      <span class="card-number">1</span>
+      <h3>Aprendizaje Basado en Casos (ABC) <br><span style="font-weight: 400; font-size: 0.8rem; color: #2e5d83;">Método de Casos</span></h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>Estrategia central del proyecto. Los alumnos analizan un caso realista (Daniel) para aplicar conceptos teóricos a una situación concreta.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Desarrolla habilidades de diagnóstico, razonamiento clínico y toma de decisiones en contextos organizacionales, simulando el rol de un psicólogo organizacional.</p>
+      </div>
+    </div>
+
+    <!-- 2. ABP -->
+    <div class="card">
+      <span class="card-number">2</span>
+      <h3>Aprendizaje Basado en Problemas (ABP)</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>Problema complejo (estrés laboral de Daniel) sin solución única. El alumno identifica el problema, analiza causas y propone soluciones.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Estimula el pensamiento crítico, la capacidad de análisis sistémico y la creatividad para generar intervenciones psicosociales efectivas.</p>
+      </div>
+    </div>
+
+    <!-- 3. Aprendizaje Significativo -->
+    <div class="card">
+      <span class="card-number">3</span>
+      <h3>Aprendizaje Significativo</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>El alumno conecta nuevos conceptos (teorías y herramientas del documento "Manejo del Estrés") con conocimientos previos y los aplica a un contexto significativo.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Facilita la retención del conocimiento al darle relevancia práctica y permitir que el alumno construya su propio entendimiento.</p>
+      </div>
+    </div>
+
+    <!-- 4. Colaborativo -->
+    <div class="card">
+      <span class="card-number">4</span>
+      <h3>Estrategia de Aprendizaje Colaborativo</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>En su fase de socialización: aunque el proyecto es individual, se sugiere compartir y discutir hallazgos en clase o grupos pequeños antes de la entrega final.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Enriquecer el análisis mediante diferentes perspectivas, fomentar el diálogo académico y la retroalimentación entre pares.</p>
+      </div>
+    </div>
+
+    <!-- 5. Autónomo -->
+    <div class="card">
+      <span class="card-number">5</span>
+      <h3>Aprendizaje Autónomo o Auto-dirigido</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>El alumno gestiona su tiempo, realiza lectura profunda del documento base, investiga recursos complementarios y estructura su proyecto de manera independiente.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Desarrolla habilidades de autorregulación, autodisciplina y gestión del conocimiento, competencias clave para el ejercicio profesional continuo.</p>
+      </div>
+    </div>
+
+    <!-- 6. Basado en Tareas -->
+    <div class="card">
+      <span class="card-number">6</span>
+      <h3>Aprendizaje Basado en Tareas <br><span style="font-weight: 400; font-size: 0.8rem; color: #2e5d83;">(Task-Based Learning)</span></h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>Cada actividad del proyecto (Evaluar, Planificar, Remediar, etc.) constituye una tarea específica que el alumno debe completar para construir el producto final.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Facilita el aprendizaje secuencial y permite al alumno concentrarse en habilidades específicas (diagnóstico, diseño de intervención, evaluación) antes de integrarlas.</p>
+      </div>
+    </div>
+
+    <!-- 7. Reflexivo -->
+    <div class="card">
+      <span class="card-number">7</span>
+      <h3>Aprendizaje Reflexivo</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>A través de las secciones de "Conclusiones" y "Reflexiones Personales", el alumno evalúa su propio proceso de aprendizaje, identifica desafíos y conecta el contenido con su experiencia personal.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Promueve la metacognición (pensar sobre el propio pensamiento) y el desarrollo de una postura crítica y ética frente a la intervención psicológica.</p>
+      </div>
+    </div>
+
+    <!-- 8. Descubrimiento -->
+    <div class="card">
+      <span class="card-number">8</span>
+      <h3>Aprendizaje por Descubrimiento</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>El alumno no recibe soluciones directas, sino que debe "descubrirlas" a través del análisis del caso, la aplicación de herramientas y la integración de secciones del documento base.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Fortalece la curiosidad intelectual y la capacidad de síntesis, ya que el alumno construye el plan de intervención a partir de múltiples fuentes y su propio criterio.</p>
+      </div>
+    </div>
+
+    <!-- 9. Simulación -->
+    <div class="card">
+      <span class="card-number">9</span>
+      <h3>Estrategia de Simulación</h3>
+      <span class="desc-label">📌 Descripción</span>
+      <p>Al colocarse en el rol de psicólogo organizacional que debe ayudar a Daniel, el alumno simula una situación profesional real.</p>
+      <div class="funcion">
+        <strong>🎯 Función</strong>
+        <p>Prepara al estudiante para el mundo laboral, desarrollando competencias como la empatía, la objetividad profesional y la redacción de informes técnicos.</p>
+      </div>
+    </div>
+
+  </div> <!-- fin grid -->
+
+  <!-- pie -->
+  <div class="footer-note">
+    <div class="logo-univ">
+      <strong>Universidad Juárez del Estado de Durango</strong> · Facultad de Psicología
+    </div>
+    <div class="modo">
+      📘 Educación virtual · <i>Estrategias de aprendizaje</i>
+    </div>
+  </div>
+
+  <!-- pequeña nota de contexto (opcional) -->
+  <div style="margin-top: 1.8rem; background: #f1f7fc; border-radius: 1.6rem; padding: 0.8rem 1.6rem; font-size: 0.85rem; color: #1d4768; border: 1px solid #dae6f2;">
+    <span style="font-weight: 600;">🧩 Proyecto integrador “Manejo del Estrés”</span> — Cada estrategia contribuye al desarrollo de competencias profesionales desde el enfoque de la psicología organizacional.
+  </div>
+
+</div> <!-- fin container -->
+</body>
+</html>
